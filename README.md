@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ DeepShield — AI Face-Swap Deepfake Detector
 
 > Detect face-swap deepfakes in images and videos using a pretrained transformer model, OpenCV face detection, and a FastAPI backend with a drag-and-drop frontend.
@@ -355,3 +356,6 @@ MIT License. See `LICENSE` for details.
 **Ch. Bhanu Prakash** — CS Engineering, Presidency University, Bengaluru
 
 [GitHub](https://github.com/bhanuchukka2005-spec) · [LinkedIn](https://linkedin.com/in/chukka-bhanu-prakash) · [LeetCode](https://leetcode.com/u/Bhanu_heroo7)
+=======
+# studentProject
+>>>>>>> 4259e745c828ef4763d9bac8ccda0b1c4b570ff6
